@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GARONY — Digital Design Museum</title>
+  <meta name="description" content="아이디어를 시각적으로, 메시지를 명확하게. 모션·비주얼 포트폴리오 Digital Design Museum.">
+  <link rel="icon" href="images/logo-mark.png" type="image/png">
+  <!-- 카톡·메일로 링크 보낼 때 뜨는 미리보기 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GARONY — Digital Design Museum">
+  <meta property="og:description" content="Visual / Digital Designer GARONY의 포트폴리오. 아이디어를 시각적으로, 메시지를 명확하게.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="./js/index.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="GARONY Digital Design Museum 홈">
+        <img src="images/logo-gdm.png" alt="" width="103" height="48">
+        <span class="logo__text"><span class="logo__name">GARONY</span><span class="logo__sub">Digital Design Museum</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb"><span></span></button>
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <a class="label" href="exhibition.html">Exhibition</a>
+        <a class="label" href="about.html">About</a>
+        <a class="label" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero">
+      <div class="hero__text">
+        <p class="label accent">GARONY · Visual / Digital Designer</p>
+        <h1 class="hero__title">Digital<br>Design<br>Museum</h1>
+        <div>
+          <p class="hero__lead sub">A space where my works live.</p>
+          <p class="hero__lead-kr d-only">아이디어를 시각적으로, 메시지를 명확하게.</p>
+        </div>
+        <p class="hero__cta label"><a class="link-underline" href="exhibition.html">Explore More →</a></p>
+      </div>
+      <div class="hero__visual">
+        <a class="hero__link is-loading" href="artwork.html?group=Motion&amp;num=0">
+          <picture><source media="(max-width: 768px)" srcset="images/m-hero-transfer-space.jpg"><img src="images/hero-transfer-space.jpg" alt="대표 작품 Transfer: 우주를 떠다니는 장면" width="831" height="647"></picture>
+          <p class="hero__badge label d-only">Now Showing — <span class="hero__badge-title">Transfer</span></p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 쇼릴: videos/showreel.mp4 파일을 넣으면 자동으로 나타나요 -->
+    <section class="divider showreel" data-needs-file="videos/showreel.mp4" hidden>
+      <div class="container showreel__inner">
+        <div class="section-head">
+          <h2 class="section-title">Showreel</h2>
+          <p class="label sub">Highlights 2026</p>
+        </div>
+        <video class="showreel__video" data-src="videos/showreel.mp4" poster="images/showreel-poster.jpg" controls playsinline preload="metadata" aria-label="GARONY 쇼릴 영상"></video>
+      </div>
+    </section>
+
+    <section class="divider" id="works">
+      <div class="container works">
+        <div class="section-head reveal">
+          <h2 class="section-title">Selected Works</h2>
+          <p class="label sub">Room 01 — Motion</p>
+        </div>
+        <div class="grid-2 reveal">
+          <a class="work-card" href="artwork.html?group=Motion&amp;num=0">
+            <div class="work-card__thumb"><picture><img src="images/work-transfer-concert.jpg" alt="Transfer: 콘서트장 장면" loading="lazy" width="693" height="391"></picture></div>
+            <div class="work-card__meta label"><span class="accent">No.001<span class="d-only"> · AI Video</span></span><span class="year">2026</span></div>
+            <h3 class="work-card__title">Transfer</h3>
+          </a>
+          <a class="work-card" href="artwork.html?group=Motion&amp;num=1">
+            <div class="work-card__thumb"><picture><img src="images/work-beyond-jeep.jpg" alt="Beyond the Road: 사막을 달리는 지프" loading="lazy" width="693" height="391"></picture></div>
+            <div class="work-card__meta label"><span class="accent">No.002<span class="d-only"> · Motion Graphic</span></span><span class="year">2026</span></div>
+            <h3 class="work-card__title">Beyond the Road</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container label">
+      <span>© 2026 Digital Design Museum</span>
+      <a href="#main" data-to-top>Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

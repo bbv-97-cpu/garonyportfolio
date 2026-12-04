@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exhibition — Digital Design Museum</title>
+  <meta name="description" content="Digital Design Museum의 전시 작품: 모션, 그래픽, 오브제.">
+  <link rel="icon" href="images/logo-mark.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="./js/exhibition.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="GARONY Digital Design Museum 홈">
+        <img src="images/logo-gdm.png" alt="" width="103" height="48">
+        <span class="logo__text"><span class="logo__name">GARONY</span><span class="logo__sub">Digital Design Museum</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb"><span></span></button>
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <a class="label" href="exhibition.html" aria-current="page">Exhibition</a>
+        <a class="label" href="about.html">About</a>
+        <a class="label" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container page-intro">
+      <div>
+        <p class="label accent d-only">The Collection</p>
+        <h1 class="page-title">Exhibition</h1>
+        <p class="page-intro__lead sub">Explore my creative works.</p>
+      </div>
+      <p class="label sub d-only" id="work-count">3 Rooms · 6 Works</p>
+    </section>
+
+    <section class="divider" id="room-01">
+      <div class="container room">
+        <div class="section-head reveal">
+          <h2 class="room__title">Room 01 — Motion</h2>
+          <p class="label label--kr sub d-only">영상 · 모션그래픽</p>
+        </div>
+        <div class="grid-3 reveal" data-works="Motion">
+          <a class="work-card" href="artwork.html?group=Motion&amp;num=0">
+            <div class="work-card__thumb has-m"><picture><source media="(max-width: 768px)" srcset="images/m-work-transfer-subway.jpg"><img src="images/work-transfer-space.jpg" alt="Transfer: 우주를 떠다니는 장면" loading="lazy" width="693" height="391"></picture></div>
+            <div class="work-card__meta label"><span class="accent">No.001<span class="d-only"> · AI Video</span></span><span class="year">2026</span></div>
+            <h3 class="work-card__title">Transfer</h3>
+          </a>
+          <a class="work-card" href="artwork.html?group=Motion&amp;num=1">
+            <div class="work-card__thumb has-m"><picture><source media="(max-width: 768px)" srcset="images/m-work-beyond-grille.jpg"><img src="images/work-beyond-goanywhere.jpg" alt="Beyond the Road: GO ANYWHERE 장면" loading="lazy" width="693" height="391"></picture></div>
+            <div class="work-card__meta label"><span class="accent">No.002<span class="d-only"> · Motion Graphic</span></span><span class="year">2026</span></div>
+            <h3 class="work-card__title">Beyond the Road</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="divider" id="room-02">
+      <div class="container room">
+        <div class="rooms-row">
+          <div class="rooms-row__group rooms-row__group--two reveal">
+            <div class="section-head">
+              <h2 class="room__title">Room 02 — Graphic</h2>
+              <p class="label label--kr sub">타이포 · 2D 그래픽</p>
+            </div>
+            <div class="grid-2" data-works="Graphic">
+              <a class="work-card" href="artwork.html?group=Graphic&amp;num=0">
+                <div class="work-card__thumb"><picture><img src="images/work-food-type.jpg" alt="Food Type: 오렌지 타이포그래피" loading="lazy" width="693" height="391"></picture></div>
+                <div class="work-card__meta label"><span class="accent">No.003<span class="d-only"> · 2D Graphic</span></span><span class="year">2026</span></div>
+                <h3 class="work-card__title">Food Type</h3>
+              </a>
+              <a class="work-card" href="artwork.html?group=Graphic&amp;num=1">
+                <div class="work-card__thumb"><picture><img src="images/work-kinetic-typography.jpg" alt="Kinetic Typography: 무지개 배경 타이포그래피" loading="lazy" width="693" height="391"></picture></div>
+                <div class="work-card__meta label"><span class="accent">No.004<span class="d-only"> · Typography</span></span><span class="year">2026</span></div>
+                <h3 class="work-card__title">Kinetic Typography</h3>
+              </a>
+            </div>
+          </div>
+          <div class="rooms-row__group reveal" id="room-03">
+            <div class="section-head">
+              <h2 class="room__title">Room 03 — Object</h2>
+              <p class="label sub">3D</p>
+            </div>
+            <div data-works="Object">
+              <a class="work-card" href="artwork.html?group=Object&amp;num=0">
+                <div class="work-card__thumb"><picture><img src="images/work-3d-animation.jpg" alt="3D Animation: 놀이공원 3D 장면" loading="lazy" width="693" height="391"></picture></div>
+                <div class="work-card__meta label"><span class="accent">No.005<span class="d-only"> · 3D</span></span><span class="year">2026</span></div>
+                <h3 class="work-card__title">3D Animation</h3>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container label">
+      <span>© 2026 Digital Design Museum</span>
+      <a href="#main" data-to-top>Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

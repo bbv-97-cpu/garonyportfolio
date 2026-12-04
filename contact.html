@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Digital Design Museum</title>
+  <meta name="description" content="Let's create something visual. 연락처: 이메일, 인스타그램, 비핸스.">
+  <link rel="icon" href="images/logo-mark.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="GARONY Digital Design Museum 홈">
+        <img src="images/logo-gdm.png" alt="" width="103" height="48">
+        <span class="logo__text"><span class="logo__name">GARONY</span><span class="logo__sub">Digital Design Museum</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb"><span></span></button>
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <a class="label" href="exhibition.html">Exhibition</a>
+        <a class="label" href="about.html">About</a>
+        <a class="label" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container contact">
+      <p class="label accent">Contact</p>
+      <h1 class="contact__title">Let’s create<br>something <i>visual.</i></h1>
+      <ul class="contact-list reveal">
+        <!-- [ ] 안의 값을 실제 정보로 바꾸세요. -->
+        <li><p class="label sub">Email</p><a href="mailto:you@example.com">[이메일 주소]</a></li>
+        <li><p class="label sub">Instagram</p><a href="https://www.instagram.com/" target="_blank" rel="noopener">[@아이디]</a></li>
+        <li><p class="label sub">Behance</p><a href="https://www.behance.net/" target="_blank" rel="noopener">[링크]</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container label">
+      <span>© 2026 Digital Design Museum</span>
+      <a href="#main" data-to-top>Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

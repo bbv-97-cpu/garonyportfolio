@@ -1,0 +1,236 @@
+{
+  "Motion": [
+    {
+      "id": "no-001",
+      "number": "No.001",
+      "category": "AI Video",
+      "year": "2026",
+      "title": "Transfer",
+      "src": "images/work-transfer-concert.jpg",
+      "alt": "Transfer: 콘서트장 장면",
+      "width": 693,
+      "height": 391,
+      "thumb": "images/work-transfer-space.jpg",
+      "thumbMobile": "images/m-work-transfer-subway.jpg",
+      "thumbAlt": "Transfer: 우주를 떠다니는 장면",
+      "video": "videos/transfer.mp4",
+      "poster": "images/transfer-video-subway.jpg",
+      "posterMobile": "images/m-transfer-video-concert.jpg",
+      "posterAlt": "작품 영상 Transfer 대표 장면",
+      "hero": "images/hero-transfer-space.jpg",
+      "heroMobile": "images/m-hero-transfer-space.jpg",
+      "headline": "소음 속에서 에어팟을 끼는 순간,\n귀 속에서 다른 곳으로 환승한다.",
+      "description": "출근길 지하철의 소음 속에서 에어팟을 착용하는 순간, 우주·영화관·콘서트장으로 '환승'하며 안도·몰입·해방을 경험하는 광고입니다. 기능 설명 대신 감정의 변화에 집중했습니다.",
+      "descriptionShort": "출근길 지하철의 소음 속에서 우주·영화관·콘서트장으로 '환승'하며 감정의 변화를 경험하는 광고입니다.",
+      "projectInfo": {
+        "category": "AI 브랜드 광고",
+        "duration": "32 sec",
+        "tools": "Google Flow · Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · AI 영상 생성 · 편집"
+      },
+      "brief": {
+        "goal": "에어팟의 노이즈 캔슬링을 기능 설명 없이 전달하기",
+        "approach": "소음 가득한 출근길 지하철에서 에어팟을 끼는 순간 우주·영화관·콘서트장으로 '환승'하는 구조로 감정의 변화를 보여 줌",
+        "result": "스펙 대신 안도·몰입·해방이라는 경험으로 제품을 기억하게 하는 32초 AI 광고"
+      },
+      "processTitle": "Production Process",
+      "productionProcess": [
+        { "src": "images/process-01-idea.jpg", "alt": "아이디어 단계: 출근길 지하철 손잡이", "caption": "01. IDEA" },
+        { "src": "images/process-02-storyboard.jpg", "alt": "스토리보드 단계: 우주를 떠다니는 장면", "caption": "02. STORYBOARD" },
+        { "src": "images/process-03-production.jpg", "alt": "제작 단계: 에어팟 제품 엔딩", "caption": "03. PRODUCTION" }
+      ]
+    },
+    {
+      "id": "no-002",
+      "number": "No.002",
+      "category": "Motion Graphic",
+      "year": "2026",
+      "title": "Beyond the Road",
+      "src": "images/work-beyond-jeep.jpg",
+      "alt": "Beyond the Road: 사막을 달리는 지프",
+      "width": 693,
+      "height": 391,
+      "thumb": "images/work-beyond-goanywhere.jpg",
+      "thumbMobile": "images/m-work-beyond-grille.jpg",
+      "thumbAlt": "Beyond the Road: GO ANYWHERE 장면",
+      "video": "videos/beyond-the-road.mp4",
+      "poster": "images/beyond-video-poster.jpg",
+      "posterAlt": "작품 영상 Beyond the Road 대표 장면: 비포장 도로 위에 새겨진 BEYOND THE ROAD 타이포",
+      "hero": "images/hero-beyond.jpg",
+      "headline": "길이 끝나는 곳에서,\n모험은 시작된다.",
+      "description": "Jeep의 강인함과 도전 정신을 시각화해 자유와 모험의 브랜드 이미지를 전달하는 모션그래픽입니다. 산·계곡·사막 세 개의 챕터를 넘어 \"어디든 가고, 뭐든 한다\"는 메시지로 이어지며, Jeep의 상징인 7칸 그릴을 단순한 도형으로 바꿔 영상의 시작과 끝을 묶었습니다.",
+      "descriptionShort": "Jeep의 도전 정신을 산·계곡·사막 세 챕터와 대형 타이포로 표현한 브랜드 모션그래픽입니다.",
+      "projectInfo": {
+        "category": "브랜드 모션그래픽",
+        "duration": "30 sec",
+        "tools": "Google Flow · Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · AI 영상 생성 · 편집"
+      },
+      "brief": {
+        "goal": "Jeep의 강인함과 도전 정신을 30초 안에 전달하기",
+        "approach": "산·계곡·사막 세 챕터로 나누고, Jeep의 7칸 그릴을 단순한 도형으로 바꿔 시작과 끝을 연결",
+        "result": "브랜드 상징(그릴)이 오프닝과 엔딩을 묶는 30초 브랜드 모션그래픽"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        { "src": "images/process-beyond-01.jpg", "alt": "오프닝: 막대 7개가 Jeep 그릴로 바뀌는 장면", "caption": "01. OPENING" },
+        { "src": "images/process-beyond-02.jpg", "alt": "사막 챕터: 오렌지 배경 위 대형 숫자 03", "caption": "02. CHAPTER — DESERT" },
+        { "src": "images/process-beyond-03.jpg", "alt": "엔딩: Jeep 로고와 DON'T HOLD BACK 손글씨", "caption": "03. ENDING" }
+      ]
+    },
+    {
+      "id": "no-003",
+      "number": "No.003",
+      "category": "Motion Infographic",
+      "year": "2026",
+      "title": "Motion Infographic",
+      "src": "images/work-infographic.jpg",
+      "alt": "Motion Infographic: 유통기한을 확인하는 주스병 캐릭터",
+      "width": 693,
+      "height": 391,
+      "thumb": "images/work-infographic-548.jpg",
+      "thumbAlt": "Motion Infographic: 음식 아이콘으로 만든 숫자 548",
+      "video": "videos/infographic.mp4",
+      "poster": "images/infographic-video-poster.jpg",
+      "posterAlt": "작품 영상 Motion Infographic 대표 장면: DATE EXPIRED? 문구와 유통기한 라벨을 단 주스병",
+      "hero": "images/hero-infographic.jpg",
+      "headline": "유통기한은 팔 수 있는 날,\n소비기한은 먹을 수 있는 날.",
+      "description": "유통기한을 먹을 수 있는 마지막 날로 착각해 멀쩡한 음식이 버려지는 문제를 다룬 모션 인포그래픽입니다. 두 기한의 차이에서 시작해 2023년 소비기한 표시제가 도입된 이유, 한 해 548만 t의 음식물 쓰레기와 1조 960억 원의 처리 비용, 집에서 할 수 있는 보관·확인·계획 구매 방법까지 차이 → 이유 → 문제 → 변화 → 실천 순서로 풀었습니다. 유통기한은 테라코타, 소비기한은 올리브 색으로 영상 전체에서 일관되게 구분했습니다.",
+      "descriptionShort": "유통기한과 소비기한의 차이, 버려지는 음식의 비용과 실천 방법을 플랫 일러스트로 풀어낸 모션 인포그래픽입니다.",
+      "projectInfo": {
+        "category": "모션 인포그래픽 · 공익 정보",
+                "duration": "80 sec",
+        "tools": "After Effects · Claude",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · 자료 조사 · AI 캐릭터 제작 · 모션",
+        "ai": "AI: 캐릭터 일러스트 제작 (Claude) / 직접: 기획 · 자료 조사 · 스토리보드 · 모션"
+      },
+      "brief": {
+        "goal": "날짜를 잘못 읽어 버려지는 음식을 줄이도록, 두 기한의 차이를 소비자가 한눈에 알게 하기",
+        "approach": "8장면 스토리보드로 차이 → 이유 → 문제 → 변화 → 실천을 구성하고, 통계 숫자를 음식 아이콘으로 쌓아 시각화",
+        "result": "'유통기한은 팔 수 있는 날, 소비기한은 먹을 수 있는 날' 한 문장으로 모이는 80초 모션 인포그래픽"
+      },
+      "processTitle": "Production Process",
+      "productionProcess": [
+        { "src": "images/process-info-01.jpg", "alt": "기획서: 주 타깃과 핵심 메시지 정리", "caption": "01. PLANNING" },
+        { "src": "images/process-info-02.jpg", "alt": "기획서: 8장면 스토리보드", "caption": "02. STORYBOARD" },
+        { "src": "images/process-info-03.jpg", "alt": "완성 장면: 수거·운반·처리 단계와 처리 비용 게이지", "caption": "03. MOTION" }
+      ]
+    }
+  ],
+  "Graphic": [
+    {
+      "id": "no-004",
+      "number": "No.004",
+      "category": "2D Graphic",
+      "year": "2026",
+      "title": "Food Type",
+      "src": "images/work-food-type.jpg",
+      "alt": "Food Type: 오렌지 타이포그래피",
+      "width": 693,
+      "height": 391,
+      "video": "videos/food-type.mp4",
+      "poster": "images/food-video-poster.jpg",
+      "posterAlt": "작품 영상 Food Type 대표 장면: 오렌지 사진 위의 ORANGE 타이포",
+      "hero": "images/hero-food.jpg",
+      "headline": "글자를 읽는 순간,\n맛이 먼저 보인다.",
+      "description": "과일과 디저트의 이름을 굵은 타이포로 세우고, 그 글자 안을 음식 사진으로 채운 2D 타이포그래피 모션입니다. FRUIT에서 시작해 APPLE·ORANGE·STRAWBERRY 같은 과일, Bread & Cookie·Soft·Sweet·Tasty 같은 디저트로 이어지며, 단어마다 그 음식의 색과 질감이 글자에 그대로 드러나도록 구성했습니다.",
+      "descriptionShort": "과일과 디저트의 이름을 굵은 타이포로 세우고, 글자 안을 음식 사진으로 채운 2D 타이포그래피 모션입니다.",
+      "projectInfo": {
+        "category": "2D 그래픽 · 타이포그래피 모션",
+        "duration": "20 sec",
+        "tools": "Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · 타이포 디자인 · 편집"
+      },
+      "brief": {
+        "goal": "단어만 보고도 음식의 맛과 질감이 떠오르게 하기",
+        "approach": "굵은 타이포 안을 음식 사진으로 채우고, 과일에서 디저트로 단어를 이어 감",
+        "result": "글자마다 음식의 색과 질감이 드러나는 20초 타이포그래피 모션"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        { "src": "images/process-food-01.jpg", "alt": "FRUIT 글자 안을 여러 과일 사진으로 채운 장면", "caption": "01. FRUIT" },
+        { "src": "images/process-food-02.jpg", "alt": "디저트 사진 위에 Bread & Cookie 타이포", "caption": "02. BREAD & COOKIE" },
+        { "src": "images/process-food-03.jpg", "alt": "Sweet 글자 안을 초콜릿 쿠키 사진으로 채운 장면", "caption": "03. SWEET" }
+      ]
+    },
+    {
+      "id": "no-005",
+      "number": "No.005",
+      "category": "Typography",
+      "year": "2026",
+      "title": "Kinetic Typography",
+      "src": "images/work-kinetic-typography.jpg",
+      "alt": "Kinetic Typography: 무지개 배경 타이포그래피",
+      "width": 693,
+      "height": 391,
+      "video": "videos/kinetic-typography.mp4",
+      "poster": "images/kinetic-video-poster.jpg",
+      "posterAlt": "작품 영상 Kinetic Typography 대표 장면: 무지개 배경 위 무지개색 문어 캐릭터",
+      "hero": "images/hero-kinetic.jpg",
+      "headline": "노래를 따라,\n글자도 색을 바꾼다.",
+      "description": "노래 「문어의 꿈」에 맞춰 만든 키네틱 타이포그래피입니다. 장면이 바뀔 때마다 문어 캐릭터가 그 장소의 색과 무늬로 변하고, 가사 글자도 같은 색과 형태로 움직이도록 구성했습니다. 크레파스 질감의 캐릭터와 장면마다 다른 글자 표현으로 노래의 상상력을 화면으로 옮겼습니다.",
+      "descriptionShort": "장면마다 문어 캐릭터와 가사 글자가 함께 색과 모양을 바꾸는 키네틱 타이포그래피입니다.",
+      "projectInfo": {
+        "category": "키네틱 타이포그래피",
+        "duration": "40 sec",
+        "tools": "Premiere Pro · ChatGPT",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · AI 이미지 생성 · 타이포 디자인 · 모션 편집",
+        "ai": "AI: 문어 캐릭터 이미지 생성 (ChatGPT) / 직접: 기획 · 가사 타이포 디자인 · 모션 편집"
+      },
+      "brief": {
+        "goal": "노래 「문어의 꿈」의 상상력을 화면으로 옮기기",
+        "approach": "장면마다 문어 캐릭터와 가사 글자가 같은 색·무늬로 바뀌도록 구성하고, 크레파스 질감으로 통일",
+        "result": "캐릭터와 글자가 함께 변하는 40초 키네틱 타이포그래피"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        { "src": "images/process-kinetic-01.jpg", "alt": "초록색 문어와 손글씨 타이포", "caption": "01. GREEN" },
+        { "src": "images/process-kinetic-02.jpg", "alt": "회색 줄무늬 배경 위 줄무늬 문어와 손글씨 타이포", "caption": "02. STRIPE" },
+        { "src": "images/process-kinetic-03.jpg", "alt": "빨강·무지개·회색 문어들이 함께 모인 엔딩 장면", "caption": "03. FINALE" }
+      ]
+    }
+  ],
+  "Object": [
+    {
+      "id": "no-006",
+      "number": "No.006",
+      "category": "3D",
+      "year": "2026",
+      "title": "3D Animation",
+      "src": "images/work-3d-animation.jpg",
+      "alt": "3D Animation: 놀이공원 3D 장면",
+      "width": 693,
+      "height": 391,
+      "video": "videos/3d-animation.mp4",
+      "poster": "images/3d-video-poster.jpg",
+      "posterAlt": "작품 영상 3D Animation 대표 장면: 대관람차와 풍선이 있는 파스텔 놀이공원",
+      "hero": "images/hero-3d.jpg",
+      "headline": "놀이공원을 한 바퀴 돌면,\n시청 등급이 나타난다.",
+      "description": "방송 시작 전에 나오는 ‘12세 이상 시청가’ 등급 안내를 파스텔 톤 놀이공원으로 풀어낸 3D 애니메이션입니다. 카메라가 대관람차, 풍선, 장난감 기차 사이를 지나 마지막에 입체 숫자 12와 안내 문구에 도착하도록 구성해, 딱딱한 안내 화면을 보는 재미가 있는 장면으로 바꿨습니다.",
+      "descriptionShort": "'12세 이상 시청가' 등급 안내를 파스텔 놀이공원으로 풀어낸 3D 애니메이션입니다.",
+      "projectInfo": {
+        "category": "3D 애니메이션 · 시청 등급 안내",
+        "duration": "8 sec",
+        "tools": "Premiere Pro · Blender",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · 3D 모델링 · 편집"
+      },
+      "brief": {
+        "goal": "딱딱한 '12세 이상 시청가' 안내를 보는 재미가 있는 화면으로 바꾸기",
+        "approach": "파스텔 놀이공원 사이를 카메라가 지나 입체 숫자 12에 도착하도록 동선을 설계",
+        "result": "놀이공원 한 바퀴로 등급을 알려 주는 8초 3D 애니메이션"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        { "src": "images/process-3d-01.jpg", "alt": "영화 슬레이트와 팝콘, 블록이 놓인 무대", "caption": "01. STAGE" },
+        { "src": "images/process-3d-02.jpg", "alt": "줄무늬 벽을 따라 달리는 장난감 기차", "caption": "02. TRAIN" },
+        { "src": "images/process-3d-03.jpg", "alt": "입체 숫자 12와 시청 등급 안내 문구", "caption": "03. RATING" }
+      ]
+    }
+  ]
+}
