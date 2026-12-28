@@ -1,5 +1,5 @@
 {
-  "Motion": [
+  "AI": [
     {
       "id": "no-001",
       "number": "No.001",
@@ -54,111 +54,8 @@
       ]
     },
     {
-      "id": "no-002",
-      "number": "No.002",
-      "category": "Motion Graphic",
-      "year": "2026",
-      "title": "Beyond the Road",
-      "src": "images/work-beyond-jeep.jpg",
-      "alt": "Beyond the Road: 사막을 달리는 지프",
-      "width": 693,
-      "height": 391,
-      "thumb": "images/work-beyond-goanywhere.jpg",
-      "thumbMobile": "images/m-work-beyond-grille.jpg",
-      "thumbAlt": "Beyond the Road: GO ANYWHERE 장면",
-      "video": "videos/beyond-the-road.mp4",
-      "poster": "images/beyond-video-poster.jpg",
-      "posterAlt": "작품 영상 Beyond the Road 대표 장면: 비포장 도로 위에 새겨진 BEYOND THE ROAD 타이포",
-      "hero": "images/hero-beyond.jpg",
-      "headline": "길이 끝나는 곳에서,\n모험은 시작된다.",
-      "description": "Jeep의 강인함과 도전 정신을 시각화해 자유와 모험의 브랜드 이미지를 전달하는 모션그래픽입니다. 산·계곡·사막 세 개의 챕터를 넘어 \"어디든 가고, 뭐든 한다\"는 메시지로 이어지며, Jeep의 상징인 7칸 그릴을 단순한 도형으로 바꿔 영상의 시작과 끝을 묶었습니다.",
-      "descriptionShort": "Jeep의 도전 정신을 산·계곡·사막 세 챕터와 대형 타이포로 표현한 브랜드 모션그래픽입니다.",
-      "projectInfo": {
-        "category": "브랜드 모션그래픽",
-        "duration": "30 sec",
-        "tools": "Google Flow · Premiere Pro",
-        "contribution": "100% 개인 작업",
-        "role": "기획 · 모션그래픽 · 편집",
-        "ai": "AI: 일부 영상 소스 생성 (Google Flow) / 직접: 기획 · 모션그래픽 · 편집"
-      },
-      "brief": {
-        "goal": "Jeep의 강인함과 도전 정신을 30초 안에 전달하기",
-        "approach": "산·계곡·사막 세 챕터로 나누고, Jeep의 7칸 그릴을 단순한 도형으로 바꿔 시작과 끝을 연결",
-        "result": "브랜드 상징(그릴)이 오프닝과 엔딩을 묶는 30초 브랜드 모션그래픽"
-      },
-      "processTitle": "Key Scenes",
-      "productionProcess": [
-        {
-          "src": "images/process-beyond-01.jpg",
-          "alt": "오프닝: 막대 7개가 Jeep 그릴로 바뀌는 장면",
-          "caption": "01. OPENING"
-        },
-        {
-          "src": "images/process-beyond-02.jpg",
-          "alt": "사막 챕터: 오렌지 배경 위 대형 숫자 03",
-          "caption": "02. CHAPTER — DESERT"
-        },
-        {
-          "src": "images/process-beyond-03.jpg",
-          "alt": "엔딩: Jeep 로고와 DON'T HOLD BACK 손글씨",
-          "caption": "03. ENDING"
-        }
-      ]
-    },
-    {
-      "id": "no-003",
-      "number": "No.003",
-      "category": "Motion Infographic",
-      "year": "2026",
-      "title": "Motion Infographic",
-      "src": "images/work-infographic.jpg",
-      "alt": "Motion Infographic: 유통기한을 확인하는 주스병 캐릭터",
-      "width": 693,
-      "height": 391,
-      "thumb": "images/work-infographic-548.jpg",
-      "thumbAlt": "Motion Infographic: 음식 아이콘으로 만든 숫자 548",
-      "video": "videos/infographic.mp4",
-      "poster": "images/infographic-video-poster.jpg",
-      "posterAlt": "작품 영상 Motion Infographic 대표 장면: DATE EXPIRED? 문구와 유통기한 라벨을 단 주스병",
-      "hero": "images/hero-infographic.jpg",
-      "headline": "유통기한은 팔 수 있는 날,\n소비기한은 먹을 수 있는 날.",
-      "description": "유통기한을 먹을 수 있는 마지막 날로 착각해 멀쩡한 음식이 버려지는 문제를 다룬 모션 인포그래픽입니다. 두 기한의 차이에서 시작해 2023년 소비기한 표시제가 도입된 이유, 한 해 548만 t의 음식물 쓰레기와 1조 960억 원의 처리 비용, 집에서 할 수 있는 보관·확인·계획 구매 방법까지 차이 → 이유 → 문제 → 변화 → 실천 순서로 풀었습니다. 유통기한은 테라코타, 소비기한은 올리브 색으로 영상 전체에서 일관되게 구분했습니다.",
-      "descriptionShort": "유통기한과 소비기한의 차이, 버려지는 음식의 비용과 실천 방법을 플랫 일러스트로 풀어낸 모션 인포그래픽입니다.",
-      "projectInfo": {
-        "category": "모션 인포그래픽 · 공익 정보",
-        "duration": "80 sec",
-        "tools": "After Effects · Claude",
-        "contribution": "100% 개인 작업",
-        "role": "기획 · 자료 조사 · AI 캐릭터 제작 · 모션",
-        "ai": "AI: 캐릭터 일러스트 제작 (Claude) / 직접: 기획 · 자료 조사 · 스토리보드 · 모션"
-      },
-      "brief": {
-        "goal": "날짜를 잘못 읽어 버려지는 음식을 줄이도록, 두 기한의 차이를 소비자가 한눈에 알게 하기",
-        "approach": "8장면 스토리보드로 차이 → 이유 → 문제 → 변화 → 실천을 구성하고, 통계 숫자를 음식 아이콘으로 쌓아 시각화",
-        "result": "'유통기한은 팔 수 있는 날, 소비기한은 먹을 수 있는 날' 한 문장으로 모이는 80초 모션 인포그래픽"
-      },
-      "processTitle": "Production Process",
-      "productionProcess": [
-        {
-          "src": "images/process-info-01.jpg",
-          "alt": "기획서: 주 타깃과 핵심 메시지 정리",
-          "caption": "01. PLANNING"
-        },
-        {
-          "src": "images/process-info-02.jpg",
-          "alt": "기획서: 8장면 스토리보드",
-          "caption": "02. STORYBOARD"
-        },
-        {
-          "src": "images/process-info-03.jpg",
-          "alt": "완성 장면: 수거·운반·처리 단계와 처리 비용 게이지",
-          "caption": "03. MOTION"
-        }
-      ]
-    },
-    {
       "id": "no-007",
-      "number": "No.007",
+      "number": "No.002",
       "category": "AI Commercial",
       "year": "2026",
       "title": "Christmas Cake",
@@ -214,7 +111,7 @@
     },
     {
       "id": "no-008",
-      "number": "No.008",
+      "number": "No.003",
       "category": "AI Music Video",
       "year": "2026",
       "title": "여기 봐봐",
@@ -268,10 +165,113 @@
       ]
     }
   ],
-  "Graphic": [
+  "2D": [
+    {
+      "id": "no-002",
+      "number": "No.004",
+      "category": "Motion Graphic",
+      "year": "2026",
+      "title": "Beyond the Road",
+      "src": "images/work-beyond-jeep.jpg",
+      "alt": "Beyond the Road: 사막을 달리는 지프",
+      "width": 693,
+      "height": 391,
+      "thumb": "images/work-beyond-goanywhere.jpg",
+      "thumbMobile": "images/m-work-beyond-grille.jpg",
+      "thumbAlt": "Beyond the Road: GO ANYWHERE 장면",
+      "video": "videos/beyond-the-road.mp4",
+      "poster": "images/beyond-video-poster.jpg",
+      "posterAlt": "작품 영상 Beyond the Road 대표 장면: 비포장 도로 위에 새겨진 BEYOND THE ROAD 타이포",
+      "hero": "images/hero-beyond.jpg",
+      "headline": "길이 끝나는 곳에서,\n모험은 시작된다.",
+      "description": "Jeep의 강인함과 도전 정신을 시각화해 자유와 모험의 브랜드 이미지를 전달하는 모션그래픽입니다. 산·계곡·사막 세 개의 챕터를 넘어 \"어디든 가고, 뭐든 한다\"는 메시지로 이어지며, Jeep의 상징인 7칸 그릴을 단순한 도형으로 바꿔 영상의 시작과 끝을 묶었습니다.",
+      "descriptionShort": "Jeep의 도전 정신을 산·계곡·사막 세 챕터와 대형 타이포로 표현한 브랜드 모션그래픽입니다.",
+      "projectInfo": {
+        "category": "브랜드 모션그래픽",
+        "duration": "30 sec",
+        "tools": "Google Flow · Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · 모션그래픽 · 편집",
+        "ai": "AI: 일부 영상 소스 생성 (Google Flow) / 직접: 기획 · 모션그래픽 · 편집"
+      },
+      "brief": {
+        "goal": "Jeep의 강인함과 도전 정신을 30초 안에 전달하기",
+        "approach": "산·계곡·사막 세 챕터로 나누고, Jeep의 7칸 그릴을 단순한 도형으로 바꿔 시작과 끝을 연결",
+        "result": "브랜드 상징(그릴)이 오프닝과 엔딩을 묶는 30초 브랜드 모션그래픽"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        {
+          "src": "images/process-beyond-01.jpg",
+          "alt": "오프닝: 막대 7개가 Jeep 그릴로 바뀌는 장면",
+          "caption": "01. OPENING"
+        },
+        {
+          "src": "images/process-beyond-02.jpg",
+          "alt": "사막 챕터: 오렌지 배경 위 대형 숫자 03",
+          "caption": "02. CHAPTER — DESERT"
+        },
+        {
+          "src": "images/process-beyond-03.jpg",
+          "alt": "엔딩: Jeep 로고와 DON'T HOLD BACK 손글씨",
+          "caption": "03. ENDING"
+        }
+      ]
+    },
+    {
+      "id": "no-003",
+      "number": "No.005",
+      "category": "Motion Infographic",
+      "year": "2026",
+      "title": "Motion Infographic",
+      "src": "images/work-infographic.jpg",
+      "alt": "Motion Infographic: 유통기한을 확인하는 주스병 캐릭터",
+      "width": 693,
+      "height": 391,
+      "thumb": "images/work-infographic-548.jpg",
+      "thumbAlt": "Motion Infographic: 음식 아이콘으로 만든 숫자 548",
+      "video": "videos/infographic.mp4",
+      "poster": "images/infographic-video-poster.jpg",
+      "posterAlt": "작품 영상 Motion Infographic 대표 장면: DATE EXPIRED? 문구와 유통기한 라벨을 단 주스병",
+      "hero": "images/hero-infographic.jpg",
+      "headline": "유통기한은 팔 수 있는 날,\n소비기한은 먹을 수 있는 날.",
+      "description": "유통기한을 먹을 수 있는 마지막 날로 착각해 멀쩡한 음식이 버려지는 문제를 다룬 모션 인포그래픽입니다. 두 기한의 차이에서 시작해 2023년 소비기한 표시제가 도입된 이유, 한 해 548만 t의 음식물 쓰레기와 1조 960억 원의 처리 비용, 집에서 할 수 있는 보관·확인·계획 구매 방법까지 차이 → 이유 → 문제 → 변화 → 실천 순서로 풀었습니다. 유통기한은 테라코타, 소비기한은 올리브 색으로 영상 전체에서 일관되게 구분했습니다.",
+      "descriptionShort": "유통기한과 소비기한의 차이, 버려지는 음식의 비용과 실천 방법을 플랫 일러스트로 풀어낸 모션 인포그래픽입니다.",
+      "projectInfo": {
+        "category": "모션 인포그래픽 · 공익 정보",
+        "duration": "80 sec",
+        "tools": "After Effects · Claude",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · 자료 조사 · AI 캐릭터 제작 · 모션",
+        "ai": "AI: 캐릭터 일러스트 제작 (Claude) / 직접: 기획 · 자료 조사 · 스토리보드 · 모션"
+      },
+      "brief": {
+        "goal": "날짜를 잘못 읽어 버려지는 음식을 줄이도록, 두 기한의 차이를 소비자가 한눈에 알게 하기",
+        "approach": "8장면 스토리보드로 차이 → 이유 → 문제 → 변화 → 실천을 구성하고, 통계 숫자를 음식 아이콘으로 쌓아 시각화",
+        "result": "'유통기한은 팔 수 있는 날, 소비기한은 먹을 수 있는 날' 한 문장으로 모이는 80초 모션 인포그래픽"
+      },
+      "processTitle": "Production Process",
+      "productionProcess": [
+        {
+          "src": "images/process-info-01.jpg",
+          "alt": "기획서: 주 타깃과 핵심 메시지 정리",
+          "caption": "01. PLANNING"
+        },
+        {
+          "src": "images/process-info-02.jpg",
+          "alt": "기획서: 8장면 스토리보드",
+          "caption": "02. STORYBOARD"
+        },
+        {
+          "src": "images/process-info-03.jpg",
+          "alt": "완성 장면: 수거·운반·처리 단계와 처리 비용 게이지",
+          "caption": "03. MOTION"
+        }
+      ]
+    },
     {
       "id": "no-004",
-      "number": "No.004",
+      "number": "No.006",
       "category": "2D Graphic",
       "year": "2026",
       "title": "Food Type",
@@ -319,7 +319,7 @@
     },
     {
       "id": "no-005",
-      "number": "No.005",
+      "number": "No.007",
       "category": "Typography",
       "year": "2026",
       "title": "Kinetic Typography",
@@ -368,7 +368,7 @@
     },
     {
       "id": "no-009",
-      "number": "No.009",
+      "number": "No.008",
       "category": "Motion Graphics",
       "year": "2026",
       "title": "The Powerpuff Girls × Sailor Moon",
@@ -415,10 +415,10 @@
       ]
     }
   ],
-  "Object": [
+  "3D": [
     {
       "id": "no-006",
-      "number": "No.006",
+      "number": "No.009",
       "category": "3D",
       "year": "2026",
       "title": "3D Animation",
