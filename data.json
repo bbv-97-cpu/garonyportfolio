@@ -265,54 +265,6 @@
           "caption": "03. ENDING"
         }
       ]
-    },
-    {
-      "id": "no-009",
-      "number": "No.009",
-      "category": "Motion Graphics",
-      "year": "2026",
-      "title": "The Powerpuff Girls × Sailor Moon",
-      "src": "images/work-ppg-sailor.jpg",
-      "alt": "The Powerpuff Girls × Sailor Moon: 변신을 마친 세 캐릭터의 단체 장면",
-      "width": 693,
-      "height": 391,
-      "video": "videos/motion-graphic.mp4",
-      "poster": "images/motion-video-poster.jpg",
-      "posterAlt": "작품 영상 The Powerpuff Girls × Sailor Moon 대표 장면: 물방울 배경 위에서 변신한 버블스",
-      "hero": "images/hero-ppg-sailor.jpg",
-      "headline": "세 소녀의 변신이 모여,\n하나의 새로운 시퀀스가 된다.",
-      "description": "애니메이션 파워퍼프걸과 세일러문의 시각적 특징을 결합한 크로스오버 모션그래픽 영상입니다. 블로썸, 버블스, 버터컵 세 캐릭터가 마법소녀로 변신하는 과정을 중심으로 구성했으며, 파워퍼프걸 특유의 캐릭터 디자인에 세일러문의 상징적인 의상과 변신 연출을 접목했습니다. 캐릭터별 색상과 개성을 살린 그래픽 및 애니메이션을 통해 하나의 새로운 변신 시퀀스를 구현했습니다.",
-      "descriptionShort": "블로썸, 버블스, 버터컵이 세일러문 스타일의 마법소녀로 변신하는 크로스오버 모션그래픽입니다.",
-      "projectInfo": {
-        "category": "2D 모션그래픽 · 캐릭터 애니메이션",
-        "duration": "63 sec",
-        "tools": "After Effects · Premiere Pro",
-        "contribution": "100% 개인 작업",
-        "role": "기획 · 그래픽 제작 · 모션"
-      },
-      "brief": {
-        "goal": "서로 다른 두 애니메이션의 시각적 정체성을 유지하면서 새로운 조합 만들기",
-        "approach": "캐릭터와 의상, 액세서리를 개별 그래픽 요소로 분리하고, 캐릭터별 고유 색상에 따라 배경 패턴·그래픽 효과·움직임에 차이를 둠",
-        "result": "개별 변신 장면이 마지막 단체 장면으로 이어지는 63초 크로스오버 모션그래픽"
-      },
-      "processTitle": "Key Scenes",
-      "productionProcess": [
-        {
-          "src": "images/process-ppg-01.jpg",
-          "alt": "핑크 계열 방사형 패턴 위에서 변신한 블로썸",
-          "caption": "01. BLOSSOM"
-        },
-        {
-          "src": "images/process-ppg-02.jpg",
-          "alt": "블루 계열 물방울 그래픽 위에서 변신한 버블스",
-          "caption": "02. BUBBLES"
-        },
-        {
-          "src": "images/process-ppg-03.jpg",
-          "alt": "그린 계열 배경 위에서 변신한 버터컵",
-          "caption": "03. BUTTERCUP"
-        }
-      ]
     }
   ],
   "Graphic": [
@@ -410,6 +362,54 @@
           "src": "images/process-kinetic-03.jpg",
           "alt": "빨강·무지개·회색 문어들이 함께 모인 엔딩 장면",
           "caption": "03. FINALE"
+        }
+      ]
+    },
+    {
+      "id": "no-009",
+      "number": "No.009",
+      "category": "Motion Graphics",
+      "year": "2026",
+      "title": "The Powerpuff Girls × Sailor Moon",
+      "src": "images/work-ppg-sailor.jpg",
+      "alt": "The Powerpuff Girls × Sailor Moon: 변신을 마친 세 캐릭터의 단체 장면",
+      "width": 693,
+      "height": 391,
+      "video": "videos/motion-graphic.mp4",
+      "poster": "images/motion-video-poster.jpg",
+      "posterAlt": "작품 영상 The Powerpuff Girls × Sailor Moon 대표 장면: 물방울 배경 위에서 변신한 버블스",
+      "hero": "images/hero-ppg-sailor.jpg",
+      "headline": "세 소녀의 변신이 모여,\n하나의 새로운 시퀀스가 된다.",
+      "description": "애니메이션 파워퍼프걸과 세일러문의 시각적 특징을 결합한 크로스오버 모션그래픽 영상입니다. 블로썸, 버블스, 버터컵 세 캐릭터가 마법소녀로 변신하는 과정을 중심으로 구성했으며, 파워퍼프걸 특유의 캐릭터 디자인에 세일러문의 상징적인 의상과 변신 연출을 접목했습니다. 캐릭터별 색상과 개성을 살린 그래픽 및 애니메이션을 통해 하나의 새로운 변신 시퀀스를 구현했습니다.",
+      "descriptionShort": "블로썸, 버블스, 버터컵이 세일러문 스타일의 마법소녀로 변신하는 크로스오버 모션그래픽입니다.",
+      "projectInfo": {
+        "category": "2D 모션그래픽 · 캐릭터 애니메이션",
+        "duration": "63 sec",
+        "tools": "After Effects · Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · 그래픽 제작 · 모션"
+      },
+      "brief": {
+        "goal": "서로 다른 두 애니메이션의 시각적 정체성을 유지하면서 새로운 조합 만들기",
+        "approach": "캐릭터와 의상, 액세서리를 개별 그래픽 요소로 분리하고, 캐릭터별 고유 색상에 따라 배경 패턴·그래픽 효과·움직임에 차이를 둠",
+        "result": "개별 변신 장면이 마지막 단체 장면으로 이어지는 63초 크로스오버 모션그래픽"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        {
+          "src": "images/process-ppg-01.jpg",
+          "alt": "핑크 계열 방사형 패턴 위에서 변신한 블로썸",
+          "caption": "01. BLOSSOM"
+        },
+        {
+          "src": "images/process-ppg-02.jpg",
+          "alt": "블루 계열 물방울 그래픽 위에서 변신한 버블스",
+          "caption": "02. BUBBLES"
+        },
+        {
+          "src": "images/process-ppg-03.jpg",
+          "alt": "그린 계열 배경 위에서 변신한 버터컵",
+          "caption": "03. BUTTERCUP"
         }
       ]
     }
