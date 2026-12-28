@@ -81,9 +81,10 @@
       "projectInfo": {
         "category": "AI 광고 · 시즌 캠페인",
         "duration": "30 sec",
-        "tools": "Google Flow · Premiere Pro",
+        "tools": "ChatGPT · Google Flow · Premiere Pro",
         "contribution": "100% 개인 작업",
-        "role": "기획 · AI 영상 생성 · 편집"
+        "role": "기획 · AI 이미지 생성 · AI 영상 생성 · 편집",
+        "ai": "AI: 이미지 생성 (ChatGPT) · 영상 생성 (Google Flow) / 직접: 기획 · 편집 (Premiere Pro)"
       },
       "brief": {
         "goal": "크리스마스는 소중한 사람과 함께할 때 더 즐거운 날이라는 메시지를 제품 홍보 없이 전달하기",
@@ -136,9 +137,10 @@
       "projectInfo": {
         "category": "AI 뮤직비디오",
         "duration": "36 sec",
-        "tools": "Google Flow · Premiere Pro",
+        "tools": "ChatGPT · Google Flow · Premiere Pro",
         "contribution": "100% 개인 작업",
-        "role": "기획 · AI 영상 생성 · 편집"
+        "role": "기획 · AI 이미지 생성 · AI 영상 생성 · 편집",
+        "ai": "AI: 이미지 생성 (ChatGPT) · 영상 생성 (Google Flow) / 직접: 기획 · 편집 (Premiere Pro)"
       },
       "brief": {
         "goal": "당연하게 여겼던 일상이 시간이 지나 소중한 추억이 되는 순간을 표현하기",
@@ -189,10 +191,10 @@
       "projectInfo": {
         "category": "브랜드 모션그래픽",
         "duration": "30 sec",
-        "tools": "Google Flow · Premiere Pro",
+        "tools": "After Effects · Premiere Pro · Google Flow",
         "contribution": "100% 개인 작업",
         "role": "기획 · 모션그래픽 · 편집",
-        "ai": "AI: 일부 영상 소스 생성 (Google Flow) / 직접: 기획 · 모션그래픽 · 편집"
+        "ai": "AI: 일부 영상 소스 생성 (Google Flow) / 직접: 기획 · 모션그래픽 (After Effects) · 편집 (Premiere Pro)"
       },
       "brief": {
         "goal": "Jeep의 강인함과 도전 정신을 30초 안에 전달하기",
@@ -386,9 +388,10 @@
       "projectInfo": {
         "category": "2D 모션그래픽 · 캐릭터 애니메이션",
         "duration": "63 sec",
-        "tools": "After Effects · Premiere Pro",
+        "tools": "Illustrator · After Effects · Google Flow",
         "contribution": "100% 개인 작업",
-        "role": "기획 · 그래픽 제작 · 모션"
+        "role": "기획 · 일러스트 · 모션",
+        "ai": "AI: 오프닝 영상 생성 (Google Flow) / 직접: 기획 · 일러스트 (Illustrator) · 모션 (After Effects)"
       },
       "brief": {
         "goal": "서로 다른 두 애니메이션의 시각적 정체성을 유지하면서 새로운 조합 만들기",
