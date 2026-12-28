@@ -36,9 +36,21 @@
       },
       "processTitle": "Production Process",
       "productionProcess": [
-        { "src": "images/process-01-idea.jpg", "alt": "아이디어 단계: 출근길 지하철 손잡이", "caption": "01. IDEA" },
-        { "src": "images/process-02-storyboard.jpg", "alt": "스토리보드 단계: 우주를 떠다니는 장면", "caption": "02. STORYBOARD" },
-        { "src": "images/process-03-production.jpg", "alt": "제작 단계: 에어팟 제품 엔딩", "caption": "03. PRODUCTION" }
+        {
+          "src": "images/process-01-idea.jpg",
+          "alt": "아이디어 단계: 출근길 지하철 손잡이",
+          "caption": "01. IDEA"
+        },
+        {
+          "src": "images/process-02-storyboard.jpg",
+          "alt": "스토리보드 단계: 우주를 떠다니는 장면",
+          "caption": "02. STORYBOARD"
+        },
+        {
+          "src": "images/process-03-production.jpg",
+          "alt": "제작 단계: 에어팟 제품 엔딩",
+          "caption": "03. PRODUCTION"
+        }
       ]
     },
     {
@@ -75,9 +87,21 @@
       },
       "processTitle": "Key Scenes",
       "productionProcess": [
-        { "src": "images/process-beyond-01.jpg", "alt": "오프닝: 막대 7개가 Jeep 그릴로 바뀌는 장면", "caption": "01. OPENING" },
-        { "src": "images/process-beyond-02.jpg", "alt": "사막 챕터: 오렌지 배경 위 대형 숫자 03", "caption": "02. CHAPTER — DESERT" },
-        { "src": "images/process-beyond-03.jpg", "alt": "엔딩: Jeep 로고와 DON'T HOLD BACK 손글씨", "caption": "03. ENDING" }
+        {
+          "src": "images/process-beyond-01.jpg",
+          "alt": "오프닝: 막대 7개가 Jeep 그릴로 바뀌는 장면",
+          "caption": "01. OPENING"
+        },
+        {
+          "src": "images/process-beyond-02.jpg",
+          "alt": "사막 챕터: 오렌지 배경 위 대형 숫자 03",
+          "caption": "02. CHAPTER — DESERT"
+        },
+        {
+          "src": "images/process-beyond-03.jpg",
+          "alt": "엔딩: Jeep 로고와 DON'T HOLD BACK 손글씨",
+          "caption": "03. ENDING"
+        }
       ]
     },
     {
@@ -101,7 +125,7 @@
       "descriptionShort": "유통기한과 소비기한의 차이, 버려지는 음식의 비용과 실천 방법을 플랫 일러스트로 풀어낸 모션 인포그래픽입니다.",
       "projectInfo": {
         "category": "모션 인포그래픽 · 공익 정보",
-                "duration": "80 sec",
+        "duration": "80 sec",
         "tools": "After Effects · Claude",
         "contribution": "100% 개인 작업",
         "role": "기획 · 자료 조사 · AI 캐릭터 제작 · 모션",
@@ -114,9 +138,165 @@
       },
       "processTitle": "Production Process",
       "productionProcess": [
-        { "src": "images/process-info-01.jpg", "alt": "기획서: 주 타깃과 핵심 메시지 정리", "caption": "01. PLANNING" },
-        { "src": "images/process-info-02.jpg", "alt": "기획서: 8장면 스토리보드", "caption": "02. STORYBOARD" },
-        { "src": "images/process-info-03.jpg", "alt": "완성 장면: 수거·운반·처리 단계와 처리 비용 게이지", "caption": "03. MOTION" }
+        {
+          "src": "images/process-info-01.jpg",
+          "alt": "기획서: 주 타깃과 핵심 메시지 정리",
+          "caption": "01. PLANNING"
+        },
+        {
+          "src": "images/process-info-02.jpg",
+          "alt": "기획서: 8장면 스토리보드",
+          "caption": "02. STORYBOARD"
+        },
+        {
+          "src": "images/process-info-03.jpg",
+          "alt": "완성 장면: 수거·운반·처리 단계와 처리 비용 게이지",
+          "caption": "03. MOTION"
+        }
+      ]
+    },
+    {
+      "id": "no-007",
+      "number": "No.007",
+      "category": "AI Video",
+      "year": "2026",
+      "title": "Christmas Cake",
+      "src": "images/work-christmas-cake.jpg",
+      "alt": "Christmas Cake: MERRY CHRISTMAS 케이크 위 두 눈사람",
+      "width": 693,
+      "height": 391,
+      "video": "videos/ai-christmas-cake.mp4",
+      "poster": "images/christmas-video-poster.jpg",
+      "posterAlt": "작품 영상 Christmas Cake 대표 장면: 케이크 위에서 만난 두 눈사람",
+      "hero": "images/hero-christmas.jpg",
+      "headline": "케이크 위 작은 겨울,\n눈사람 둘이 크리스마스를 만난다.",
+      "description": "눈 내리는 창밖과 벽난로가 있는 따뜻한 거실에서 시작해, 크리스마스 케이크 위의 작은 세계로 들어가는 AI 영상입니다. 생크림 위에서 두 눈사람이 만나 인사를 나누고, 마지막에 카메라가 물러나며 MERRY CHRISTMAS 케이크 전체가 드러나도록 구성했습니다.",
+      "descriptionShort": "따뜻한 거실에서 케이크 위 작은 세계로 들어가, 두 눈사람의 크리스마스를 담은 AI 영상입니다.",
+      "projectInfo": {
+        "category": "AI 영상 · 시즌 콘텐츠",
+        "duration": "30 sec",
+        "tools": "Google Flow · Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · AI 영상 생성 · 편집"
+      },
+      "brief": {
+        "goal": "크리스마스의 따뜻한 분위기를 케이크 하나로 전달하기",
+        "approach": "거실 전경에서 케이크 위 디테일로 들어갔다가, 마지막에 케이크 전체로 빠지는 카메라 흐름으로 구성",
+        "result": "두 눈사람의 만남으로 크리스마스의 설렘을 담은 30초 AI 영상"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        {
+          "src": "images/process-christmas-01.jpg",
+          "alt": "눈 내리는 창과 벽난로가 있는 크리스마스 거실",
+          "caption": "01. LIVING ROOM"
+        },
+        {
+          "src": "images/process-christmas-02.jpg",
+          "alt": "케이크 위에서 인사하는 두 눈사람",
+          "caption": "02. SNOWMEN"
+        },
+        {
+          "src": "images/process-christmas-03.jpg",
+          "alt": "MERRY CHRISTMAS 문구가 새겨진 케이크 전체",
+          "caption": "03. MERRY CHRISTMAS"
+        }
+      ]
+    },
+    {
+      "id": "no-008",
+      "number": "No.008",
+      "category": "AI Video",
+      "year": "2026",
+      "title": "Look Here",
+      "src": "images/work-look-here.jpg",
+      "alt": "Look Here: 케이크 앞에서 웃는 여성",
+      "width": 693,
+      "height": 391,
+      "video": "videos/ai-mv.mp4",
+      "poster": "images/mv-video-poster.jpg",
+      "posterAlt": "작품 영상 Look Here 대표 장면: 케이크 앞에서 손을 흔드는 여성",
+      "hero": "images/hero-look-here.jpg",
+      "headline": "혼자 켠 촛불 앞에서,\n\"여기 봐봐.\"",
+      "description": "케이크에 초를 꽂는 장면에서 시작해 밝은 낮의 웃음과 어두운 밤의 촛불을 오가며 감정의 변화를 담은 AI 뮤직비디오입니다. 같은 공간, 같은 케이크를 빛과 표정만 바꿔 보여 주고, 마지막에 \"여기 봐봐\"라는 손글씨와 사진 한 장으로 마무리했습니다.",
+      "descriptionShort": "같은 케이크 앞, 밝은 낮과 어두운 밤을 오가며 감정의 변화를 담은 AI 뮤직비디오입니다.",
+      "projectInfo": {
+        "category": "AI 뮤직비디오",
+        "duration": "36 sec",
+        "tools": "Google Flow · Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · AI 영상 생성 · 편집"
+      },
+      "brief": {
+        "goal": "같은 공간 안에서 인물의 감정 변화를 보여 주기",
+        "approach": "케이크와 촛불을 중심 소품으로 두고, 낮과 밤의 빛과 표정 대비로 장면을 구성",
+        "result": "\"여기 봐봐\" 한마디로 모이는 36초 AI 뮤직비디오"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        {
+          "src": "images/process-look-01.jpg",
+          "alt": "밝은 낮, 케이크 앞에서 웃는 장면",
+          "caption": "01. DAY"
+        },
+        {
+          "src": "images/process-look-02.jpg",
+          "alt": "어두운 밤, 촛불 켠 케이크 앞에 앉은 장면",
+          "caption": "02. NIGHT"
+        },
+        {
+          "src": "images/process-look-03.jpg",
+          "alt": "여기 봐봐 손글씨와 사진으로 구성한 엔딩",
+          "caption": "03. ENDING"
+        }
+      ]
+    },
+    {
+      "id": "no-009",
+      "number": "No.009",
+      "category": "Motion Graphic",
+      "year": "2026",
+      "title": "Powerpuff Girls × Sailor Moon",
+      "src": "images/work-ppg-sailor.jpg",
+      "alt": "Powerpuff Girls × Sailor Moon: 세 캐릭터가 함께 등장하는 오프닝",
+      "width": 693,
+      "height": 391,
+      "video": "videos/motion-graphic.mp4",
+      "poster": "images/motion-video-poster.jpg",
+      "posterAlt": "작품 영상 Powerpuff Girls × Sailor Moon 대표 장면: 비눗방울 배경 위 변신한 캐릭터",
+      "hero": "images/hero-ppg-sailor.jpg",
+      "headline": "세 소녀가,\n세일러 전사로 변신한다.",
+      "description": "파워퍼프걸 세 캐릭터가 세일러문 스타일로 변신하는 과정을 그린 팬아트 모션그래픽입니다. 캐릭터마다 고유의 색(핑크·블루·그린)으로 배경과 효과를 바꾸고, 리본·치마·부츠가 차례로 바뀌는 변신 시퀀스를 만든 뒤 두 작품의 로고를 합친 타이틀로 마무리했습니다.",
+      "descriptionShort": "파워퍼프걸 세 캐릭터가 세일러문 스타일로 변신하는 팬아트 모션그래픽입니다.",
+      "projectInfo": {
+        "category": "모션그래픽 · 팬아트",
+        "duration": "63 sec",
+        "tools": "After Effects · Premiere Pro",
+        "contribution": "100% 개인 작업",
+        "role": "기획 · 모션 · 편집"
+      },
+      "brief": {
+        "goal": "두 작품의 캐릭터 감성을 하나의 변신 시퀀스로 합치기",
+        "approach": "캐릭터별 대표색으로 장면을 나누고, 부분 클로즈업으로 의상이 바뀌는 과정을 차례로 보여 줌",
+        "result": "세 캐릭터의 변신이 하나의 타이틀로 이어지는 63초 모션그래픽"
+      },
+      "processTitle": "Key Scenes",
+      "productionProcess": [
+        {
+          "src": "images/process-ppg-01.jpg",
+          "alt": "핑크 배경 위 변신한 블로섬",
+          "caption": "01. BLOSSOM"
+        },
+        {
+          "src": "images/process-ppg-02.jpg",
+          "alt": "비눗방울 배경 위 변신한 버블",
+          "caption": "02. BUBBLES"
+        },
+        {
+          "src": "images/process-ppg-03.jpg",
+          "alt": "그린 배경 위 변신한 버터컵",
+          "caption": "03. BUTTERCUP"
+        }
       ]
     }
   ],
@@ -152,9 +332,21 @@
       },
       "processTitle": "Key Scenes",
       "productionProcess": [
-        { "src": "images/process-food-01.jpg", "alt": "FRUIT 글자 안을 여러 과일 사진으로 채운 장면", "caption": "01. FRUIT" },
-        { "src": "images/process-food-02.jpg", "alt": "디저트 사진 위에 Bread & Cookie 타이포", "caption": "02. BREAD & COOKIE" },
-        { "src": "images/process-food-03.jpg", "alt": "Sweet 글자 안을 초콜릿 쿠키 사진으로 채운 장면", "caption": "03. SWEET" }
+        {
+          "src": "images/process-food-01.jpg",
+          "alt": "FRUIT 글자 안을 여러 과일 사진으로 채운 장면",
+          "caption": "01. FRUIT"
+        },
+        {
+          "src": "images/process-food-02.jpg",
+          "alt": "디저트 사진 위에 Bread & Cookie 타이포",
+          "caption": "02. BREAD & COOKIE"
+        },
+        {
+          "src": "images/process-food-03.jpg",
+          "alt": "Sweet 글자 안을 초콜릿 쿠키 사진으로 채운 장면",
+          "caption": "03. SWEET"
+        }
       ]
     },
     {
@@ -189,9 +381,21 @@
       },
       "processTitle": "Key Scenes",
       "productionProcess": [
-        { "src": "images/process-kinetic-01.jpg", "alt": "초록색 문어와 손글씨 타이포", "caption": "01. GREEN" },
-        { "src": "images/process-kinetic-02.jpg", "alt": "회색 줄무늬 배경 위 줄무늬 문어와 손글씨 타이포", "caption": "02. STRIPE" },
-        { "src": "images/process-kinetic-03.jpg", "alt": "빨강·무지개·회색 문어들이 함께 모인 엔딩 장면", "caption": "03. FINALE" }
+        {
+          "src": "images/process-kinetic-01.jpg",
+          "alt": "초록색 문어와 손글씨 타이포",
+          "caption": "01. GREEN"
+        },
+        {
+          "src": "images/process-kinetic-02.jpg",
+          "alt": "회색 줄무늬 배경 위 줄무늬 문어와 손글씨 타이포",
+          "caption": "02. STRIPE"
+        },
+        {
+          "src": "images/process-kinetic-03.jpg",
+          "alt": "빨강·무지개·회색 문어들이 함께 모인 엔딩 장면",
+          "caption": "03. FINALE"
+        }
       ]
     }
   ],
@@ -227,9 +431,21 @@
       },
       "processTitle": "Key Scenes",
       "productionProcess": [
-        { "src": "images/process-3d-01.jpg", "alt": "영화 슬레이트와 팝콘, 블록이 놓인 무대", "caption": "01. STAGE" },
-        { "src": "images/process-3d-02.jpg", "alt": "줄무늬 벽을 따라 달리는 장난감 기차", "caption": "02. TRAIN" },
-        { "src": "images/process-3d-03.jpg", "alt": "입체 숫자 12와 시청 등급 안내 문구", "caption": "03. RATING" }
+        {
+          "src": "images/process-3d-01.jpg",
+          "alt": "영화 슬레이트와 팝콘, 블록이 놓인 무대",
+          "caption": "01. STAGE"
+        },
+        {
+          "src": "images/process-3d-02.jpg",
+          "alt": "줄무늬 벽을 따라 달리는 장난감 기차",
+          "caption": "02. TRAIN"
+        },
+        {
+          "src": "images/process-3d-03.jpg",
+          "alt": "입체 숫자 12와 시청 등급 안내 문구",
+          "caption": "03. RATING"
+        }
       ]
     }
   ]
